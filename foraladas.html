@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script defer src="darul-hifz-project-script.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  
+    
+    <link rel="stylesheet" href="darul-hifz-project.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+    <link rel="stylesheet" href="darul-hifz-project.css">
+   
+    <style>
+       </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top" style="background-color: #e3f2fd;">  
+    <div class="container-fluid">
+      <a class="navbar-brand me-auto" style="padding-left: 02%;" href="#"> <img style="height: 58px; width: 100%;" src="darul hifj web project img folder/logo de darul hifj.png" alt="Darul-Hifz-Logo"></a>
+      
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel" style="background-color: #e3f2fd;">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">  <a class="navbar-brand me-auto" href="#"> <img style="height: 75px; width: 100%;" src="darul hifj web project img folder/logo de darul hifj.png" alt="Darul-Hifz-Logo"></a></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-3" style="gap: 12px;">
+            <li class="nav-item">
+              <a class="nav-link active mx-large-2" aria-current="page" href="darul-hifz-project.html">হোম-পেজ</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                কোর্সসমূহ
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="darul-hifz-project course-1.html">এক বছরে হিফজুল কুরআন কোর্স</a></li>
+                <li><a class="dropdown-item" href="darul-hifz-project course-2.html">শিক্ষক প্রশিক্ষণ কোর্স</a></li>
+                <li><a class="dropdown-item" href="darul-hifz-project course-3.html">হালাল ভাবে ডিজিটাল মার্কেটিং ( সম্পূর্ণ কোর্স )</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item" href="darul-hifz-project all courses.html"> দারুল হিফজ এর সকল কোর্সসমূহ</a></li>
+              </ul>
+              
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                যোগাযোগ
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item">যোগাযোগ করুন</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item"> <ion-icon style="font-size: 18px;" name="mail"></ion-icon> darulhifj@gmail.com</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item"><ion-icon style="font-size: 18px;" name="call"></ion-icon> ০১২৩৪৫৬৭৮৯১১</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item">আরো কিছু</a></li>
+                </ul>
+              
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                প্রোফাইল
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">আপনার প্রোফাইল</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item" href="#">কনসালটেন্সি</a></li>
+                <hr class="dropdown-divider">
+                <li><a class="dropdown-item" href="#">জরুরি সেবা</a></li>
+              </ul>
+              
+            </li>
+          </ul>
+
+        </div>
+      </div>
+
+      <div class="d-flex align-item-center justify-content-center my-2">
+        <div id="cart" class="cart" data-totalitems="0">
+         <a href="darul-hifz-project-cart-in.html" style="text-decoration: none;"><ion-icon class="cart-icon" name="cart-outline"></ion-icon></a>
+      </div>
+  </div>
+      <a class=" login-sign-btn" style="border-radius: 50px;" href="#">সাইন-ইন</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+ 
+    
+  <br><br><br><br><br>
+    <div class="page-wrapper">
+        <button id="addtocart" class="addtocart-btn">
+            আপনার কার্টে এড করুন
+            <span class="cart-item"></span>
+        </button>
+    </div>
+    
+    <div class="bg-dark p-5 m-3" style="border-radius: 15px; animation: fade 1s ease-in 2s; opacity: 9;">
+      <h2 class="fw-bolder text-white text-center" style=" background: linear-gradient(to right, #5165e7,#2bd156,#4db5ff); background-clip: text; -webkit-text-fill-color: transparent; pointer-events: none; animation: fade 1s ease-in 2s; opacity: 9;">গবেষণার কোনও বিকল্প নেই। গবেষণা এবং এক্সপেরিমেন্টে কঠিন কাজ সহজ হয়ে যায়। শিশু সাইকোলজির ওপর আমাদের ১৩ বছরের গবেষণা ও এক্সপেরিমেন্টে প্রায় ৬০০ শিক্ষার্থীর ওপর প্রায়োগিক সুপার টিচিং মেথড এটি। যাতে অল্প সময়ে স্বল্প পরিশ্রমে খুব সহজে কুরআন মুখস্থ করতে পারে, শিশু থেকে প্রবীণ যে কেউ। তাই এই সময়ে হাফেজ হওয়া আসলেই খুব সহজ।</h2>
+      <br>
+      <p class="text-center" style="font-size: 1rem; font-weight: 600; background: linear-gradient(to right, #5165e7,#2bd156,#4db5ff); background-clip: text; -webkit-text-fill-color: transparent; pointer-events: none; animation: fade 1s ease-in 2s; opacity: 9;">প্রেক্ষাপট ও উদ্দেশ্যঃ ১. করোনা ভাইরাস, লকডাউন ইস্যুতে স্কুল ও মাদরাসাগামী বাচ্চাদের হাফেজ হওয়ায় প্রতিবন্ধকতা! বিশেষ করে আবাসিক ব্যবস্থাপনায় শিশুর স্বাস্থ্য ঝুঁকি, মানসিক চাপ, শারীরিক নির্যাতন, অনাকাঙ্ক্ষিত দুর্ঘটনাসহ আরও বিভিন্ন প্রাসঙ্গিক সমস্যা। ২. প্র্যাকটিসিং মুসলিমের সংখ্যা প্রতিনিয়ত বাড়তে থাকায় (আলহামদুলিল্লাহ) তাদের ভিতরে কুরআনের হাফেজ হওয়ার তীব্র আকাঙ্ক্ষা! বিশেষ করে ভার্সিটি শিক্ষার্থী, কর্মজীবী ও বিভিন্ন পেশাজীবী নারীপুরুষ এবং গৃহিণীরা যেন নিজ ব্যস্ততার পাশাপাশি প্রতিদিন নির্দিষ্ট কিছু সময় দিয়ে অল্প সময়ে স্বল্প পরিশ্রমে খুব সহজে হাফেজ হয়ে যেতে পারেন। ৩. সেই লক্ষ্যে দারুল হিফজের এই ক্ষুদ্র প্রচেষ্টা অনলাইন হিফজুল কুরআন।</p>
+    <a href="https://darulhifj.com/" class="w-100 fw-bolder btn btn-outline-success" style=" background: linear-gradient(to right, #5165e7,#2bd156,#4db5ff); animation: fade 1s ease-in 2s; opacity: 9;">বিস্তারিত জানতে</a>
+    </div>
+    <style>
+
+      
+    </style>
+    <script>
+       
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

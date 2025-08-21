@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hut Offers</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="offerPopup" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <h2>বিশেষ অফার!</h2>
+            <p>আপনার প্রথম অর্ডারে ২০% ডিস্কাউন্ট!</p>
+            <button id="orderNowBtn">এখন অর্ডার করুন</button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1>Pizza Hut Bangladesh</h1>
+        <p>স্বাদে অগ্রগামী!</p>
+    </div>
+
+    <div class="container">
+        <h1>অফারের কাউন্টডাউন</h1>
+        <div id="countdown"></div>
+    </div>
+
+    <div class="modal" id="offerModal"></div>
+        <div class="modal-content">
+            <span class="close" id="closeBtn">&times;</span>
+            <h1>অফার!</h1>
+            <p id="countdown"></p>
+        </div>
+    </div>
+
+    <style>
+        .modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.close {
+    cursor: pointer;
+    font-size: 20px;
+    float: right;
+}
+        .container {
+    text-align: center;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#countdown {
+    font-size: 16px;
+    margin: 20px 0;
+}
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    text-align: center;
+    padding: 50px;
+}
+
+.popup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.close-btn {
+    cursor: pointer;
+    font-size: 24px;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+}
+
+    </style>
+
+    <script>
+        let countdownInterval;
+
+// এখানে সময় সেট করুন (সেকেন্ডে)
+let timeRemaining = 120; // উদাহরণ: 120 সেকেন্ড = 2 মিনিট
+
+function startCountdown() {
+    const modal = document.getElementById("offerModal");
+    const countdownElement = document.getElementById("countdown");
+
+    modal.style.display = "flex"; // মডালটি দেখান
+    updateCountdownDisplay(countdownElement, timeRemaining);
+
+    countdownInterval = setInterval(() => {
+        timeRemaining--;
+        updateCountdownDisplay(countdownElement, timeRemaining);
+
+        if (timeRemaining <= 0) {
+            clearInterval(countdownInterval);
+            modal.style.display = "none"; // মডালটি লুকান
+        }
+    }, 1000);
+}
+
+function updateCountdownDisplay(element, seconds) {
+    const minutes = Math.floor(seconds / 60);
+    const remainingSeconds = seconds % 60;
+    element.textContent = `${minutes} মিনিট এবং ${remainingSeconds} সেকেন্ড বাকি`;
+}
+
+// মডাল বন্ধ করার জন্য
+document.getElementById("closeBtn").onclick = function() {
+    document.getElementById("offerModal").style.display = "none";
+    clearInterval(countdownInterval);
+}
+
+// পেজ লোড হলে কাউন্টডাউন শুরু করুন
+window.onload = startCountdown;
+
+//         let countdownInterval;
+
+// // এখানে সময় সেট করুন (সেকেন্ডে)
+// let timeRemaining = 0; // উদাহরণ: 300 সেকেন্ড = 5 মিনিট
+
+// function startCountdown() {
+//     updateCountdownDisplay(timeRemaining);
+    
+//     countdownInterval = setInterval(() => {
+//         timeRemaining--;
+//         updateCountdownDisplay(timeRemaining);
+
+//         if (timeRemaining <= 0) {
+//             clearInterval(countdownInterval);
+//             alert("সময় শেষ!");
+//         }
+//     }, 1000);
+// }
+
+// function updateCountdownDisplay(seconds) {
+//     const countdownElement = document.getElementById("countdown");
+//     const minutes = Math.floor(seconds / 60);
+//     const remainingSeconds = seconds % 60;
+//     countdownElement.textContent = `${minutes} মিনিট এবং ${remainingSeconds} সেকেন্ড বাকি`;
+// }
+
+// startCountdown();
+
+        document.addEventListener('DOMContentLoaded', () => {
+    const offerPopup = document.getElementById('offerPopup');
+    const closeBtn = document.getElementById('closeBtn');
+
+    // Popup dismiss logic
+    closeBtn.addEventListener('click', () => {
+        offerPopup.style.display = 'none';
+    });
+
+    // Show the popup (you can add a timeout or condition here)
+    offerPopup.style.display = 'flex';
+});
+
+    </script>
+</body>
+</html>

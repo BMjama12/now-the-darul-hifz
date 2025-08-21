@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animate On Scroll</title>
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+        }
+
+        /* .box-container{
+            font-family: 'Poppins', sans-serif ;
+            display: flex;
+            font-weight: 300;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            overflow-x: hidden;
+
+        } */
+
+        .box{
+            background-color: white;
+            border: 2px solid #3b3b3b;
+            color: #000;/*color: black */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 400px;
+            height: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.2) 0px 60px 40px -7px;
+            transform: translateX(400%);
+            transition: transform 2.4s ease;
+
+        }
+
+        .box:nth-of-type(even){
+            transform: translateX(-400%);
+
+        }
+         
+
+        .box.show{
+            transform: translateX(0);
+
+        }
+
+        .box h2{
+            font-size: 22px;
+            font-weight: 400;
+
+        }
+
+    </style>
+</head>
+<body>
+    
+     <br><br>
+    <h1 style="text-align: center; font-family: 'Poppins', sans-serif; margin: 10px;">Another One!!</h1>
+    <br><br>
+    <div class="box-container">
+    <div class="box" style="background-color: rgb(78, 230, 230); color: white;"><h2>HTML - 1</h2></div>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam, modi! Nulla, deserunt. Excepturi delectus sed, culpa laudantium enim adipisci aliquam nostrum ipsum non maxime ab dolores libero? Consequuntur et praesentium optio nostrum sequi ipsum, harum quasi corrupti magnam eveniet aperiam voluptates alias architecto maxime ea dolores nihil eum, delectus sit?</p>
+    <div class="box" style="background-color: #3b3b3b; color: white;"><h2>HTML - 2</h2></div>
+    <div class="box" style="background-color:cadetblue; color: white;"><h2>HTML - 3</h2></div>
+    <div class="box" style="background-color: lightgreen; color: white;"><h2>HTML - 4</h2></div>
+    <div class="box" style="background-color: lightcoral; color: white;"><h2>HTML - 5</h2></div>
+    <div class="box" style="background-color:cornflowerblue; color: white;"><h2>HTML - 6</h2></div>
+    <div class="box" style="background-color:deeppink; color: white;"><h2>HTML - 7</h2></div>
+    <div class="box" style="background-color:goldenrod; color: white;"><h2>HTML - 8</h2></div>
+    <div class="box" style="background-color:wheat; color: white;"><h2>HTML - 9</h2></div>
+    <div class="box" style="background-color:yellowgreen; color: white;"><h2>HTML - 10</h2></div>
+</div>
+
+<script>
+    const boxes = document.querySelectorAll('.box')
+    window.addEventListener('scroll', checkBoxes)
+    checkBoxes()
+
+    function checkBoxes(){
+        const triggerBottom = window.innerHeight / 5 * 4
+        boxes.forEach(box => {
+            const boxTop = box.getBoundingClientRect().top
+            if(boxTop < triggerBottom){
+                box.classList.add('show')
+            }
+
+            else{
+                box.classList.remove('show')
+            }
+
+        })
+    }
+</script>
+</body>
+</html>

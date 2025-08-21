@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Switcher</title>
+   
+</head>
+<body>
+    <div class="container">
+        <h1 id="title">স্বাগতম</h1>
+        <p id="description">এটি একটি উদাহরণ।</p>
+        <p id="description">এটি একটি উদাহরণ।</p>
+        <label for="language">ভাষা নির্বাচন করুন:</label>
+        <select id="language" onchange="changeLanguage()">
+            <option value="bn">বাংলা</option>
+            <option value="en">English</option>
+        </select>
+    </div>
+ 
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 24px;
+}
+
+label {
+    margin-top: 20px;
+    display: block;
+}
+
+    </style>
+
+    <script>
+  const texts = {
+    bn: {
+        title: "স্বাগতম",
+        description: "এটি একটি উদাহরণ। এখানে আরো লেখা থাকতে পারে।",
+    },
+    en: {
+        title: "Welcome",
+        description: "This is an example. There can be more text here sdgfsy.",
+    }
+};
+
+function changeLanguage() {
+    const lang = document.getElementById('language').value;
+    document.getElementById('title').textContent = texts[lang].title;
+    document.getElementById('description').textContent = texts[lang].description;
+}
+
+// Initialize with default language
+changeLanguage();
+
+
+    </script>
+</body>
+</html>
+

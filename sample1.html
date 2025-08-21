@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fade In on Scroll</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 200vh; /* To enable scrolling */
+    }
+
+    .text-container {
+      margin-top: 100vh; /* Adjust this to control when the text appears */
+    }
+
+    .fade-in-text {
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      font-size: 24px;
+      color: #333;
+    }
+
+    .fade-in-text.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="text-container">
+    <p class="fade-in-text">এই টেক্সটটি স্ক্রোল করার সময় আস্তে আস্তে দৃশ্যমান হবে।</p>
+  </div>
+
+  <script>
+    window.addEventListener('scroll', function() {
+      const text = document.querySelector('.fade-in-text');
+      const textPosition = text.getBoundingClientRect().top;
+      const screenPosition = window.innerHeight / 1.5; // Change 1.5 to adjust when it becomes visible
+
+      if (textPosition < screenPosition) {
+        text.classList.add('visible');
+      } else {
+        text.classList.remove('visible');
+      }
+    });
+  </script>
+  
+</body>
+</html>

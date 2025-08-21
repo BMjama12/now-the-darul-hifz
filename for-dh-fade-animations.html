@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fade animations</title>
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Tangerine">
+
+
+</head>
+<body>
+    
+
+    <div class="top-led">
+
+    </div>
+
+    <div class="website-title-container-and-web-element-container">
+
+        <div class="website-title">
+            <span>ScrollReveal.js for scroll fade effects</span>
+            <span>by bir muaz</span>
+        </div>
+
+        <div class="boxes">
+
+            <div class="line line-1">
+
+<!-- box - 1 -->
+                <div class="box">
+                    <span>Fade in - left</span>
+                </div>
+
+<!-- box -2 -->
+                               
+             <div class="box">
+                <span>Fade in - top</span>
+            </div>
+
+<!-- box - 3 -->
+            
+            <div class="box">
+                <span>Fade in - bottom</span>
+            </div>
+
+<!-- box- 4 -->
+
+            <div class="box">
+                <span>Fade in - right</span>
+            </div>
+
+ <!-- fade box-line-1 end -->
+
+            </div>
+
+            <div class="fade-boxes-line line-2">
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth
+           
+        }
+
+        body{
+
+            width: 100vw;
+            background-color: #1b1927;
+            font-family: 'Urbanist',sans-serif;
+            overflow-x: hidden;
+            position: relative;
+
+        }
+
+        .top-led{
+            position: fixed;
+            top: -30px;
+            left: 0;
+            z-index: 2;
+            width: 100vw;
+            height: 30px;
+            background-color: #fad00c;
+            box-shadow: 0 0 70px #fad00c;
+
+        }
+
+        .website-title-container-and-web-element-container{
+
+            max-width: 80%;
+            height: 100%;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .website-title{
+
+            height: 90vh;
+            display: flex;
+            margin-top: 100px;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-end;
+            font-size: 45px;
+            color: #a367e3;
+        }
+
+
+        .website-title span:nth-child(2){
+            margin-top: 20px;
+            font-size: 35px;
+            color: #fad00c;
+        }
+
+        .boxes{
+
+            width: 100%;
+        }
+
+        .boxes .fade-boxes-line{
+
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 500px;
+
+        }
+
+
+        .fade-boxes-line .box{
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+        .line-1 .box{
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 250px;
+            color: #2b2b2f;
+            border-radius: 15px;
+            background: #fad00c;
+            box-shadow: 8px 10px 50px rgba(0, 0, 0, 0.7);
+
+        }
+
+        .line-1 .box:nth-child(2), .line-1 .box:nth-child(4){
+            color: #fad00c;
+            background: #2b2b2f;
+
+        } 
+    </style>
+</body>
+</html>
